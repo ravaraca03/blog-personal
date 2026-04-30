@@ -1,0 +1,34 @@
+<nav class="navbar glass-card">
+  <div class="nav-container">
+    <div class="logo-area">
+      <h1><small>Tech Blog</small></h1>
+    </div>
+
+    <div class="status-monitor">
+      <div class="status-item" [title]="postsStatus ? 'Servidor de Posts Activo' : 'Servidor de Posts Caído'">
+        <span class="dot" [class.online]="postsStatus"></span>
+        <span class="status-label">Posts</span>
+      </div>
+      <div class="status-item" [title]="commentsStatus ? 'Servidor de Comentarios Activo' : 'Servidor de Comentarios Caído'">
+        <span class="dot" [class.online]="commentsStatus"></span>
+        <span class="status-label">Social</span>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#admin-form" class="btn-nav">Nueva Publicación</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+  <section id="admin-form" class="admin-panel">
+    <app-post-form></app-post-form>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="feed-panel">
+    <app-post-list></app-post-list>
+  </section>
+</main>

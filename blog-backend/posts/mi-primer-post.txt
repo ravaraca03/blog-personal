@@ -1,0 +1,7 @@
+---
+title: Mi Primer Post con Arquitectura
+date: 2026-02-26
+author: Arantza
+---
+¡Hola! Este es un post renderizado desde Markdown siguiendo el **Atributo de Portabilidad**.
+02:14 p. m. 26/02/2026

@@ -1,0 +1,11 @@
+<div class="glass-card form-container">
+  <h2>Nueva Publicación</h2>
+  <div class="input-group">
+    <input #t type="text" placeholder="Título del Post" class="glass-input">
+    <input #a type="text" placeholder="Tu Nombre (Autor)" class="glass-input">
+    <textarea #b placeholder="Escribe tu contenido aquí..." class="glass-textarea"></textarea>
+  </div>
+  <button (click)="publicar(t.value, a.value, b.value)" class="btn-primary">
+    Publicar en el Blog
+  </button>
+</div>

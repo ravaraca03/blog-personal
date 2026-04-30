@@ -1,0 +1,60 @@
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.status-monitor {
+  display: flex;
+  gap: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 8px 15px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-label {
+  font-size: 0.75rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* El punto indicador */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ff4b2b; /* Rojo por defecto (Offline) */
+  box-shadow: 0 0 8px #ff4b2b;
+  transition: all 0.5s ease;
+}
+
+/* Estado Online (Verde Neón) */
+.dot.online {
+  background-color: #00ff88;
+  box-shadow: 0 0 12px #00ff88;
+}
+
+.btn-nav {
+  text-decoration: none;
+  background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-nav:hover {
+  filter: brightness(1.2);
+  transform: translateY(-2px);
+}

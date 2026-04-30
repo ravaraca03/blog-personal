@@ -1,0 +1,38 @@
+<div class="blog-container">
+  <article *ngFor="let post of posts" class="post-card">
+    <header>
+      <h2>{{ post.title }}</h2>
+      <div class="meta">
+        <span>👤 {{ post.author }}</span>
+        <span>|</span>
+        <span>📅 {{ post.date | date:'longDate' }}</span>
+      </div>
+    </header>
+
+    <hr class="divider">
+
+    <div class="content">
+      {{ post.body }}
+    </div>
+
+    <section class="comments-section">
+      <h3>Comentarios ({{ post.comments?.length || 0 }})</h3>
+
+      <div class="comments-list">
+        <div *ngFor="let comment of post.comments" class="comment-bubble">
+          <p class="comment-text"><strong>{{ comment.author }}:</strong> {{ comment.text }}</p>
+          <small class="comment-date">{{ comment.date | date:'short' }}</small>
+        </div>
+        <p *ngIf="!post.comments || post.comments.length === 0" class="no-comments">Sé el primero en comentar...</p>
+      </div>
+
+      <div class="comment-form">
+        <input #userNm type="text" placeholder="Tu nombre" class="glass-input">
+        <textarea #userTxt placeholder="Escribe un comentario..." class="glass-input"></textarea>
+        <button (click)="guardarComentario(post, userNm.value, userTxt.value); userNm.value=''; userTxt.value=''" class="btn-send">
+          Enviar Comentario
+        </button>
+      </div>
+    </section>
+  </article>
+</div>
